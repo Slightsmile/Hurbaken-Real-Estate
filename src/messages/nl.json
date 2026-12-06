@@ -1,0 +1,776 @@
+{
+  "metadata": {
+    "siteName": "Huurbaken",
+    "home": {
+      "title": "Huurbaken | Directe aankoop van verhuurd vastgoed",
+      "description": "Huurbaken koopt verhuurd woongebouwde vastgoed rechtstreeks van eigenaren. Een helder, discreet proces — huurders zijn welkom."
+    },
+    "howItWorks": {
+      "title": "Hoe het werkt | Huurbaken",
+      "description": "Van eerste aanvraag tot mogelijke aankoop: zo verloopt de verkoop van uw verhuurde woning aan Huurbaken, stap voor stap."
+    },
+    "properties": {
+      "title": "Vastgoed dat we kopen | Huurbaken",
+      "description": "Verhuurde appartementen, meergezinswoningen, portefeuilles en meer. Bekijk welk woongebouwde vastgoed Huurbaken rechtstreeks koopt."
+    },
+    "about": {
+      "title": "Over Huurbaken | Huurbaken",
+      "description": "Huurbaken koopt verhuurd woongebouwde vastgoed rechtstreeks van eigenaren — met aandacht voor langetermijnbeheer, heldere communicatie en discretie."
+    },
+    "faq": {
+      "title": "Veelgestelde vragen | Huurbaken",
+      "description": "Antwoorden op de meestgestelde vragen over de directe verkoop van verhuurd vastgoed aan Huurbaken."
+    },
+    "contact": {
+      "title": "Contact | Huurbaken",
+      "description": "Start een vertrouwelijk gesprek over uw vastgoed of stel ons een algemene vraag. Wij reageren persoonlijk."
+    },
+    "sell": {
+      "title": "Uw vastgoed verkopen | Huurbaken",
+      "description": "Vertel ons in een paar stappen over uw verhuurde woning. Vrijblijvend, discreet — en de eerste stap naar een directe verkoop aan Huurbaken."
+    },
+    "privacy": {
+      "title": "Privacyverklaring | Huurbaken",
+      "description": "Hoe Huurbaken met uw persoonsgegevens omgaat: wat we verzamelen, waarom en welke rechten u heeft."
+    },
+    "imprint": {
+      "title": "Juridische informatie | Huurbaken",
+      "description": "Juridische informatie over Huurbaken (Impressum)."
+    },
+    "notFound": {
+      "title": "Pagina niet gevonden | Huurbaken"
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "howItWorks": "Hoe het werkt",
+    "properties": "Vastgoed dat we kopen",
+    "about": "Over ons",
+    "faq": "Veelgestelde vragen",
+    "contact": "Contact",
+    "cta": "Uw woning verkopen",
+    "openMenu": "Menu openen",
+    "closeMenu": "Menu sluiten",
+    "language": "Taal"
+  },
+  "footer": {
+    "tagline": "Directe aankoop van vastgoed. Persoonlijke gesprekken. Een doordacht proces.",
+    "rightNote": "Van eerste vraag tot mogelijke aankoop: één aanspreekpunt, volledige discretie en alle tijd om te beslissen.",
+    "legalNote": "Fictief merk · voorbeeldwebsite",
+    "navigationTitle": "Verder kijken",
+    "legalTitle": "Juridisch",
+    "languageTitle": "Taal",
+    "privacy": "Privacyverklaring",
+    "imprint": "Juridische informatie",
+    "copyright": "© {year} Huurbaken. Alle rechten voorbehouden."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Uw vastgoed, onze interesse",
+      "headline1": "Uw verhuurde woning.",
+      "headline2": "Een nieuwe toekomst.",
+      "support": "Verkoop uw verhuurde woning rechtstreeks aan Huurbaken. Een helder en discreet proces, opgebouwd rond uw situatie — zonder dat u zelf een koper hoeft te vinden.",
+      "primaryCta": "Bespreek uw vastgoed",
+      "secondaryCta": "Hoe het werkt",
+      "scroll": "Scroll verder",
+      "reassurance": {
+        "direct": "Directe aankoop",
+        "tenants": "Huurders zijn welkom",
+        "personal": "Persoonlijk en vertrouwelijk contact"
+      },
+      "imageAlt": "Appartementengebouw met balkons in het avondlicht"
+    },
+    "trust": {
+      "eyebrow": "Een andere manier van verkopen",
+      "title": "Vastgoed Verkopen, Zonder de Complexiteit.",
+      "paragraph1": "Een directe verkoop verkennen hoeft niet te betekenen: bezichtigingen, advertenties of wachten op de juiste koper. Huurbaken koopt verhuurd woongebouwde vastgoed rechtstreeks van eigenaren — zodat u rustig en vertrouwelijk uw mogelijkheden kunt bekijken.",
+      "paragraph2": "U deelt één keer de gegevens van uw woning. Wij nemen de tijd om uw situatie te begrijpen, en u bepaalt — volledig vrijblijvend — of een directe verkoop de juiste weg voor u is.",
+      "points": {
+        "one": "Geen bezichtigingen of openbare advertenties",
+        "two": "Eén vast aanspreekpunt",
+        "three": "Bestaande huur gerespecteerd",
+        "four": "Vrijblijvend vanaf het eerste gesprek"
+      },
+      "imageAlt": "Licht trappenhuis met warme hanglampen in een woongebouw",
+      "caption": "Elke woning wordt verkocht met de huurders erin — hun thuis blijft hun thuis."
+    },
+    "catalog": {
+      "eyebrow": "Vastgoed dat we kopen",
+      "title": "Vind Uw Categorie.",
+      "intro": "Van één verhuurd appartement tot een complete portefeuille. Verschuif de categorieën naar rechts.",
+      "dragHint": "Sleep of scroll",
+      "all": "Alles"
+    },
+    "process": {
+      "eyebrow": "Hoe het werkt",
+      "title": "Drie Stappen. Eén Gesprek.",
+      "intro": "Verkopen aan Huurbaken volgt bewust een eenvoudige weg. U weet altijd waar u aan toe bent — en u kunt op elk moment pauzeren.",
+      "steps": {
+        "one": {
+          "title": "Vertel ons over uw vastgoed",
+          "body": "Deel de basisgegevens van het gebouw, de locatie en hoe u het liefst benaderd wordt. Dit kost u slechts enkele minuten."
+        },
+        "two": {
+          "title": "Samen bekijken we de mogelijkheden",
+          "body": "Huurbaken bekijkt de informatie en neemt persoonlijk contact op met u als eigenaar om het pand en uw situatie te bespreken."
+        },
+        "three": {
+          "title": "Ontvang een persoonlijk voorstel",
+          "body": "Als het pand goed past, bespreken we een mogelijke aankoop en de vervolgstappen — in een tempo dat bij u past."
+        }
+      },
+      "cta": "Start het gesprek",
+      "ctaNote": "Vrijblijvend en vertrouwelijk"
+    },
+    "properties": {
+      "eyebrow": "Vastgoed dat we kopen",
+      "title": "Woonvastgoed, in Alle Vormen.",
+      "intro": "Van één verhuurd appartement tot een complete portefeuille: wij bekijken woongebouwde vastgoed in vele soorten en maten — altijd met de huidige huurders in gedachten.",
+      "note": "Elk pand beoordelen we afzonderlijk. Een aanvraag is de eenvoudigste manier om te ontdekken of uw pand past.",
+      "types": {
+        "apartments": {
+          "title": "Verhuurde Appartementen",
+          "description": "Losse appartementen met zittende huurders — van één unit tot een hele verdieping. Bestaande huurcontracten lopen gewoon door.",
+          "imageAlt": "Licht appartementeninterieur met eettafel en daglicht"
+        },
+        "multiFamily": {
+          "title": "Meergezinsgebouwen",
+          "description": "Appartementengebouwen en meergezinswoningen met meerdere verhuurde units, beoordeeld op locatie, staat en huursituatie.",
+          "imageAlt": "Wit appartementengebouw met gestapelde balkons tegen een heldere lucht"
+        },
+        "portfolios": {
+          "title": "Woonportefeuilles",
+          "description": "Meerdere verhuurde panden in één hand. We bekijken uw portefeuille als geheel en bespreken hoe een verkoop eruit zou kunnen zien.",
+          "imageAlt": "Luchtfoto van een woonwijk met veel woningen"
+        },
+        "mixedUse": {
+          "title": "Gemengde Gebouwen",
+          "description": "Gebouwen die woonruimte combineren met commerciële units. We bekijken de wooncomponent én het geheel.",
+          "imageAlt": "Modern woongebouw met donkere gevel en grote ramen"
+        },
+        "houses": {
+          "title": "Woningen met Huurders",
+          "description": "Eengezinswoningen en rijwoningen die momenteel verhuurd zijn — verkocht met de huurcontracten in plaats, zonder gedoe.",
+          "imageAlt": "Bakstenen rijwoningen aan een rustige woonstraat"
+        }
+      },
+      "cta": "Past Uw Vastgoed?"
+    },
+    "why": {
+      "eyebrow": "Waarom direct verkopen",
+      "title": "Wat een Directe Verkoop U Kan Bieden.",
+      "intro": "Een directe verkoop is niet de enige manier om te verkopen — maar voor veel eigenaren van verhuurd vastgoed wel de rustigste. Dit zijn de verschillen die eigenaren het meest waarderen.",
+      "points": {
+        "contact": {
+          "title": "Eén direct aanspreekpunt",
+          "body": "U spreekt gedurende het hele proces met dezelfde persoon — geen tussenpersonen, geen callcenters, geen herhalingen."
+        },
+        "noAdvertising": {
+          "title": "Geen openbare advertenties nodig",
+          "body": "Uw pand verschijnt niet op portalen, wordt niet gefotografeerd voor marketing en niet aan vreemden getoond. Gegevens blijven tussen u en ons."
+        },
+        "tenancies": {
+          "title": "Bestaande huur kan gewoon doorlopen",
+          "body": "Uw huurders blijven wonen waar ze wonen. Een verkoop verandert niets automatisch aan een bestaande huurovereenkomst."
+        },
+        "personal": {
+          "title": "Persoonlijk aandacht voor uw situatie",
+          "body": "De situatie van elke eigenaar is anders. We nemen de tijd om die van u te begrijpen voordat we over mogelijkheden praten."
+        },
+        "simpler": {
+          "title": "Mogelijk een eenvoudiger transactie",
+          "body": "Zonder openbare marketing en parallelle bezichtigingen kan de weg van eerste gesprek tot afronding merkbaar eenvoudiger zijn."
+        }
+      },
+      "disclaimer": "Een directe verkoop is niet voor elke situatie het juiste antwoord, en een aanvraag is geen belofte tot aankoop. Een aankoop hangt altijd af van de beoordeling, een wederzijdse overeenstemming en de toepasselijke wettelijke vereisten."
+    },
+    "situations": {
+      "eyebrow": "Situaties van eigenaren",
+      "title": "Eigenaren Komen in Allerlei Situaties bij Ons Uit.",
+      "intro": "Wat ze delen is een verhuurde woning en de wens om op een eenvoudige, respectvolle manier verder te gaan. Herkent u zich in een van deze situaties?",
+      "items": {
+        "inherited": {
+          "title": "Een geërfde verhuurde woning",
+          "body": "U hebt een woning met huurders geërfd en bepaalt wat ermee te doen — wellicht op afstand, en naast alle andere zaken."
+        },
+        "abroad": {
+          "title": "Beheren vanuit een andere stad of land",
+          "body": "Afstand maakt de dagelijkse taken van een verhuurder lastiger. Een directe verkoop kan rust en duidelijkheid brengen."
+        },
+        "simplify": {
+          "title": "Vereenvoudigen van een portefeuille",
+          "body": "In de loop der jaren hebt u meerdere panden opgebouwd en wilt u een deel van de verantwoordelijkheid overdragen."
+        },
+        "retirement": {
+          "title": "Voorbereiden op uw pensioen",
+          "body": "U organiseert uw financiën voor de komende jaren opnieuw en wilt liever geen verhuurder meer zijn."
+        },
+        "multiple": {
+          "title": "Verkoop van meerdere panden verkennen",
+          "body": "U bezit meer dan één verhuurd pand en wilt uw mogelijkheden begrijpen voordat u iets beslist."
+        },
+        "discreet": {
+          "title": "Waarderen van een discreet proces",
+          "body": "U houdt de zaak liever tussen u en één tegenpartij. Niets wordt gepubliceerd en gesprekken blijven vertrouwelijk."
+        }
+      }
+    },
+    "conversion": {
+      "title": "Elk Pand Heeft een Verhaal. Laten We Over Uw Praaten.",
+      "support": "Vertel ons kort over uw vastgoed. Wij nemen persoonlijk contact op om te bekijken of een directe verkoop zinvol is.",
+      "cta": "Start Uw Vastgoedaanvraag",
+      "note": "Vrijblijvend · Vertrouwelijk · Enkele minuten"
+    },
+    "faqPreview": {
+      "eyebrow": "Vaak gevraagd",
+      "title": "Vragen die Eigenaren Ons Stellen.",
+      "link": "Alle vragen bekijken"
+    },
+    "finalCta": {
+      "title": "Een Vertrouwelijk Gesprek Over Uw Vastgoed.",
+      "body": "Of u nu klaar bent om te verkopen of gewoon verkent: een eerste gesprek met Huurbaken is persoonlijk, vrijblijvend en volledig vertrouwelijk.",
+      "cta": "Neem Contact Op",
+      "secondary": "Lees Hoe Het Werkt"
+    }
+  },
+  "howItWorksPage": {
+    "hero": {
+      "eyebrow": "Hoe het werkt",
+      "title": "Uw Vastgoed Verkopen, Stap voor Stap.",
+      "intro": "Een verhuurde woning rechtstreeks verkopen is anders dan een reguliere verkoop. Dit is de weg van eerste aanvraag tot mogelijke aankoop bij Huurbaken.",
+      "imageAlt": "Rustige woonstraat bij zonsondergang met warm licht tussen de bomen"
+    },
+    "steps": {
+      "one": {
+        "title": "Deel de Gegevens van Uw Vastgoed",
+        "body": "U deelt de essentie: waar het pand staat, wat het is, hoe het momenteel bewoond is en hoe wij u mogen bereiken. Documenten zijn op dit punt niet nodig."
+      },
+      "two": {
+        "title": "Eerste Beoordeling",
+        "body": "Wij bekijken uw informatie en toetsen of het pand binnen onze focus valt. Zo ja, dan nemen we contact op; zo nee, dan zeggen we dat eerlijk."
+      },
+      "three": {
+        "title": "Persoonlijk Gesprek",
+        "body": "In een gesprek — telefonisch, via video of persoonlijk — bespreken we het pand, uw situatie en wat u wilt bereiken. Uw vragen zijn net zo welkom als die van ons."
+      },
+      "four": {
+        "title": "Beoordeling en Onderzoek van het Pand",
+        "body": "Als beide partijen willen doorgaan, beoordelen we het pand verder: locatie, staat, huursituatie en de voor een transactie relevante documentatie. Afhankelijk van de situatie hoort daar een bezichtiging bij."
+      },
+      "five": {
+        "title": "Mogelijk Aankoopvoorstel",
+        "body": "Na de beoordeling kunnen we een aankoopvoorstel uitbrengen. Het weerspiegelt wat we samen hebben geleerd — en u krijgt alle tijd om het te overwegen."
+      },
+      "six": {
+        "title": "Contractueel Proces en Afronding",
+        "body": "Als u het voorstel accepteert, wordt de transactie voorbereid met de gebruikelijke juridische stappen — contracten, waar van toepassing het notariële proces en de overdracht. Bestaande huur loopt gedurende het hele proces gewoon door."
+      }
+    },
+    "note": {
+      "title": "Een Aanvraag Is Geen Bindend Bod.",
+      "body": "Het delen van uw gegevens start alleen een gesprek. Het schept geen verplichtingen voor u en is geen belofte tot aankoop. Een aankoop komt pas tot stand na een beoordeling, een wederzijdse overeenstemming, onderzoek en de toepasselijke wettelijke vereisten — elke stap alleen met uw toestemming."
+    },
+    "faq": {
+      "eyebrow": "Goed om te weten",
+      "title": "Veelgestelde Vragen over het Proces.",
+      "link": "Bekijk de volledige FAQ"
+    },
+    "cta": {
+      "title": "Klaar om Over Uw Vastgoed te Vertellen?",
+      "support": "De eerste stap kost enkele minuten en is volledig vrijblijvend.",
+      "button": "Start Uw Vastgoedaanvraag"
+    }
+  },
+  "propertiesPage": {
+    "hero": {
+      "eyebrow": "Vastgoed dat we kopen",
+      "title": "Woonvastgoed dat Wij Overwegen.",
+      "intro": "Huurbaken richt zich op woonvastgoed met bestaande of geplande verhuur. Dit zijn de categorieën die we het vaakst bekijken — altijd individueel beoordeeld.",
+      "imageAlt": "Modern appartementengebouw met strakke architectonische lijnen"
+    },
+    "categories": {
+      "apartmentBuildings": {
+        "title": "Appartementengebouwen",
+        "description": "Gebouwen met meerdere verhuurde appartementen onder één dak — onze kerninteresse. We bekijken gebouwen van verschillende omvang, leeftijd en staat, met de huur zoals die is.",
+        "characteristics": {
+          "one": "Meerdere verhuurde units in één gebouw",
+          "two": "Elke bouwperiode welkom",
+          "three": "Bewoond zoals het is, huur blijft bestaan"
+        },
+        "imageAlt": "Appartementengebouw met balkons in het avondlicht",
+        "cta": "Aanvragen voor dit pand"
+      },
+      "multiFamilyHomes": {
+        "title": "Meergezinswoningen",
+        "description": "Woningen die zijn opgedeeld in meerdere zelfstandige units en verhuurd worden. Ook gebouwen waarvan een deel zelf bewoond is en een deel verhuurd, bekijken we.",
+        "characteristics": {
+          "one": "Twee of meer zelfstandige units",
+          "two": "Omgebouwde herenhuizen en villa's",
+          "three": "Gedeeltelijke zelfbewoning mogelijk"
+        },
+        "imageAlt": "Wit woongebouw met meerdere verdiepingen en balkons",
+        "cta": "Aanvragen voor dit pand"
+      },
+      "rentedIndividual": {
+        "title": "Verhuurde Losse Panden",
+        "description": "Losse woningen en appartementen die momenteel verhuurd zijn. Zelfs één verhuurde woning kan passen — zeker wanneer u die niet openbaar wilt adverteren.",
+        "characteristics": {
+          "one": "Eengezinswoningen en appartementen",
+          "two": "Bestaande huurovereenkomsten",
+          "three": "Discrete, niet-openbare verkoop"
+        },
+        "imageAlt": "Bakstenen rijwoningen aan een rustige straat",
+        "cta": "Aanvragen voor dit pand"
+      },
+      "portfolios": {
+        "title": "Woonportefeuilles",
+        "description": "Meerdere woonpanden in één hand, samen aangeboden. We bekijken de portefeuille als geheel en bespreken of een gecombineerde verkoop zinvol voor u is.",
+        "characteristics": {
+          "one": "Twee panden of meer",
+          "two": "Gemengde pandtypes welkom",
+          "three": "Beoordeeld als één transactie"
+        },
+        "imageAlt": "Luchtfoto van een woonwijk",
+        "cta": "Uw portefeuille aanvragen"
+      },
+      "mixedUse": {
+        "title": "Gemengde Gebouwen",
+        "description": "Gebouwen die woonunits combineren met commerciële ruimte, zoals winkels of kantoren op de begane grond. We bekijken het hele gebouw, met de wooncomponent als middelpunt.",
+        "characteristics": {
+          "one": "Woon- en commercieruimte",
+          "two": "Winkels of kantoren op de begane grond",
+          "three": "Beoordeling van het hele gebouw"
+        },
+        "imageAlt": "Modern gebouw met donkere gevel en grote ramen",
+        "cta": "Aanvragen voor dit pand"
+      }
+    },
+    "unsure": {
+      "title": "Niet Zeker of Uw Vastgoed Past?",
+      "body": "Dat hoeft niet. Veel eigenaren dienen hun pand in zonder te weten of het aansluit bij onze criteria — daarvoor is de aanvraag er juist. We bekijken elke aanvraag persoonlijk en geven u een eerlijk antwoord.",
+      "cta": "Uw Vastgoed Aanmelden",
+      "secondary": "Lees Hoe Het Werkt"
+    }
+  },
+  "aboutPage": {
+    "hero": {
+      "eyebrow": "Over Huurbaken",
+      "title": "Een Rustige, Doordachte Manier om Verhuurd Vastgoed te Verkopen.",
+      "intro": "Huurbaken koopt woonvastgoed rechtstreeks van eigenaren — verhuurde appartementengebouwen, meergezinswoningen en losse woningen. Niet als marktplaats, niet als makelaar: als koper.",
+      "imageAlt": "Elegant trappenhuis met warme verlichting"
+    },
+    "approach": {
+      "eyebrow": "Onze aanpak",
+      "title": "Hoe Werken met Huurbaken Aanvoelt.",
+      "items": {
+        "direct": {
+          "title": "Direct, niet via omwegen",
+          "body": "We kopen panden zelf. Er staat geen rij makelaars tussen u en de beslisser — u spreekt met de mensen die werkelijk beslissen."
+        },
+        "longTerm": {
+          "title": "Kopen voor de lange termijn",
+          "body": "We verwerven vastgoed om het langdurig en verantwoord te beheren. Dat bepaalt hoe we omgaan met gebouwen, huurders en eigenaren."
+        },
+        "communication": {
+          "title": "Heldere communicatie",
+          "body": "We geven de voorkeur aan gewone taal boven klein gedrukt. U weet altijd wat er is afgesproken, wat er volgt en wat dat voor u betekent."
+        },
+        "tenancies": {
+          "title": "Respect voor bestaande huur",
+          "body": "Huurders zijn geen obstakel — ze zijn bewoners. Bestaande huur loopt door, en daar gaan we met de respectvolle zorg mee om die het verdient."
+        },
+        "discretion": {
+          "title": "Discretie als standaard",
+          "body": "Een woning verkopen is een private zaak. Niets wordt gepubliceerd en wat we bespreken blijft tussen ons."
+        }
+      }
+    },
+    "quote": {
+      "text": "Een goede transactie is er een waar beide partijen met een gerust hart op terugkijken.",
+      "attribution": "Ons uitgangspunt"
+    },
+    "closing": {
+      "title": "Benieuwd of Wij de Juiste Koper Zijn?",
+      "body": "De beste manier om dat te ontdekken is een eerste gesprek. Vertel ons over uw vastgoed — persoonlijk, vrijblijvend en volledig vertrouwelijk.",
+      "cta": "Start Uw Vastgoedaanvraag",
+      "secondary": "Hoe het werkt"
+    }
+  },
+  "faqPage": {
+    "hero": {
+      "eyebrow": "FAQ",
+      "title": "Veelgestelde Vragen.",
+      "intro": "Eerlijke antwoorden op de vragen die eigenaren ons het meest stellen. Staat uw vraag er niet bij, neem dan gerust contact op — we reageren persoonlijk."
+    },
+    "categories": {
+      "basics": "De basis",
+      "process": "Proces en beoordeling",
+      "privacy": "Vertrouwelijkheid en gegevens"
+    },
+    "items": {
+      "tenants": {
+        "question": "Koopt Huurbaken ook vastgoed met huurders?",
+        "answer": "Ja. Verhuurd vastgoed — inclusief panden met bestaande huurcontracten — is onze kernfocus. Bestaande huur loopt gewoon door; een verkoop verandert niets automatisch aan de positie van een huurder."
+      },
+      "types": {
+        "question": "Welke typen vastgoed worden overwogen?",
+        "answer": "We richten ons op woonvastgoed: verhuurde appartementen, meergezinsgebouwen, losse verhuurde woningen, woonportefeuilles en gemengde gebouwen met wooncomponent. Elk pand beoordelen we afzonderlijk."
+      },
+      "inherited": {
+        "question": "Kan ik een geërfde verhuurde woning verkopen?",
+        "answer": "Ja, en dat is een veelvoorkomende situatie. Erf- en eigendomsregels verschillen per geval, dus we leggen openlijk uit welke informatie we nodig hebben en welke stappen in uw situatie gelden."
+      },
+      "binding": {
+        "question": "Is de eerste aanvraag bindend?",
+        "answer": "Nee. Het delen van uw gegevens is volledig vrijblijvend. Het start een gesprek — meer niet."
+      },
+      "information": {
+        "question": "Welke informatie moet ik verstrekken?",
+        "answer": "Locatie, pandtype en het geschatte aantal wooneenheden zijn voldoende voor een eerste gesprek. Documenten zijn op dit punt niet nodig."
+      },
+      "assessment": {
+        "question": "Hoe werkt de beoordeling van het pand?",
+        "answer": "We bekijken de gegevens die u deelt en, als het pand zou kunnen passen, bespreken we het persoonlijk met u. Afhankelijk van de situatie volgt een bezichtiging of aanvullende informatie."
+      },
+      "multiple": {
+        "question": "Kan ik meerdere panden aanvragen?",
+        "answer": "Ja. Vermeld alle panden in één aanvraag of dien ze één voor één in — zoals u dat zelf het handigst vindt."
+      },
+      "confidentiality": {
+        "question": "Hoe wordt vertrouwelijkheid gegarandeerd?",
+        "answer": "Met zorg. Uw gegevens worden alleen gebruikt om op uw aanvraag te reageren. Niets wordt gepubliceerd en uw gegevens worden niet verkocht of gedeeld voor marketingdoeleinden."
+      },
+      "duration": {
+        "question": "Hoe lang duurt het proces?",
+        "answer": "Dat hangt af van het pand en de omstandigheden van beide partijen. Een eerste gesprek volgt meestal binnen enkele werkdagen; een aankoop, indien overeengekomen, omvat vervolgstappen die de tijd nemen die ze nodig hebben."
+      },
+      "afterSubmission": {
+        "question": "Wat gebeurt er nadat ik het formulier heb verstuurd?",
+        "answer": "U ontvangt een bevestiging dat uw aanvraag is aangekomen. We bekijken die persoonlijk en nemen contact op op de manier die u verkiest, om de vervolgstappen te bespreken."
+      },
+      "renovation": {
+        "question": "Kan ik een pand verkopen dat renovatie nodig heeft?",
+        "answer": "Mogelijk. De staat van een pand is deel van onze beoordeling, geen reden om automatisch af te wijzen. Beschrijf de situatie eerlijk in uw aanvraag."
+      },
+      "documents": {
+        "question": "Moet ik documenten voorbereiden vóór het eerste gesprek?",
+        "answer": "Nee. Het eerste gesprek gaat over uw pand en uw situatie. Documenten worden pas later relevant, in de loop van een mogelijke transactie."
+      }
+    },
+    "contactCta": {
+      "title": "Uw Vraag Staat Er Niet Bij?",
+      "body": "Stel hem rechtstreeks aan ons. Een kort bericht is voldoende — we komen persoonlijk bij u terug.",
+      "button": "Neem Contact Op"
+    }
+  },
+  "contactPage": {
+    "hero": {
+      "eyebrow": "Contact",
+      "title": "Laten We een Gesprek Beginnen.",
+      "intro": "Of u nu over een verkoop nadenkt of gewoon een vraag heeft: schrijf ons en we komen persoonlijk bij u terug."
+    },
+    "propertyForm": {
+      "title": "Vastgoedaanvraag",
+      "intro": "Een korte eerste schets van uw pand. Voor een volledige aanvraag leidt ons stappenformulier u door alles heen.",
+      "name": "Volledige naam",
+      "email": "E-mailadres",
+      "postalCode": "Postcode",
+      "city": "Plaats",
+      "propertyType": "Pandtype",
+      "propertyTypePlaceholder": "Kies een pandtype",
+      "message": "Uw bericht",
+      "messagePlaceholder": "Vertel ons kort over uw vastgoed…",
+      "submit": "Vastgoedaanvraag versturen",
+      "wizardLink": "Liever een begeleid formulier? Start de vastgoedaanvraag",
+      "success": "Dank u wel. Uw vastgoedaanvraag is ontvangen — wij nemen persoonlijk contact met u op.",
+      "error": "Er ging iets mis bij het versturen van uw aanvraag. Probeer het opnieuw."
+    },
+    "generalForm": {
+      "title": "Algemene Vraag",
+      "intro": "Voor alles wat verder reikt — vragen over ons proces, feedback of iets dat niet over een specifiek pand gaat.",
+      "name": "Volledige naam",
+      "email": "E-mailadres",
+      "message": "Uw bericht",
+      "messagePlaceholder": "Hoe kunnen wij u helpen?",
+      "submit": "Bericht versturen",
+      "success": "Dank u wel. Uw bericht is ontvangen — we komen bij u terug.",
+      "error": "Er ging iets mis bij het versturen van uw bericht. Probeer het opnieuw."
+    },
+    "email": {
+      "title": "Liever e-mailen?",
+      "body": "U kunt ons ook rechtstreeks bereiken op",
+      "note": "Ingesteld via de omgeving van de site."
+    },
+    "privacyNotice": "Uw gegevens worden uitsluitend gebruikt om op uw aanvraag te reageren. Zie onze <link>privacyverklaring</link> voor hoe we met persoonsgegevens omgaan.",
+    "privacyLink": "privacyverklaring",
+    "nextSteps": {
+      "title": "Wat er Nu Gebeurt",
+      "items": {
+        "one": {
+          "title": "We lezen uw bericht",
+          "body": "Uw aanvraag wordt persoonlijk bekeken — niet door een bot, en niet met sjablonen."
+        },
+        "two": {
+          "title": "We nemen contact op",
+          "body": "U hoort binnen enkele werkdagen van ons, op de manier die u verkiest: per e-mail of telefoon."
+        },
+        "three": {
+          "title": "We bespreken de vervolgstappen",
+          "body": "Als uw pand zou kunnen passen, plannen we een eerste gesprek — volledig zonder verplichtingen."
+        }
+      }
+    }
+  },
+  "sellPage": {
+    "hero": {
+      "eyebrow": "Vastgoedaanvraag",
+      "title": "Vertel Ons Over Uw Vastgoed.",
+      "intro": "Vijf korte stappen, enkele minuten van uw tijd, volledig vrijblijvend. Uw gegevens worden vanaf het moment van versturen vertrouwelijk behandeld.",
+      "privacyNote": "Uw gegevens worden behandeld volgens onze <link>privacyverklaring</link>.",
+      "privacyLink": "privacyverklaring"
+    },
+    "wizard": {
+      "stepLabel": "Stap {current} van {total}",
+      "steps": {
+        "location": "Locatie",
+        "details": "Pandgegevens",
+        "owner": "Uw gegevens",
+        "additional": "Aanvullende informatie",
+        "review": "Controle & versturen"
+      },
+      "back": "Vorige",
+      "next": "Volgende",
+      "edit": "Wijzigen",
+      "submit": "Aanvraag Versturen",
+      "submitting": "Versturen…",
+      "errorSummaryTitle": "Controleer het volgende:",
+      "errors": {
+        "country": "Kies het land waar het pand zich bevindt.",
+        "postalCode": "Vul een postcode in.",
+        "city": "Vul de plaats in.",
+        "propertyType": "Kies het pandtype.",
+        "units": "Vul het geschatte aantal wooneenheden in (1 of meer).",
+        "area": "Vul de geschatte gebouwoppervlakte in vierkante meters in.",
+        "occupancy": "Kies de huidige bewoningsstatus.",
+        "constructionYear": "Vul een geldig bouwjaar in.",
+        "renovation": "Kies de renovatiestatus.",
+        "propertyCount": "Kies om hoeveel panden het gaat.",
+        "firstName": "Vul uw voornaam in.",
+        "lastName": "Vul uw achternaam in.",
+        "email": "Vul een geldig e-mailadres in.",
+        "phone": "Vul een geldig telefoonnummer in, of laat dit veld leeg.",
+        "contactMethod": "Laat ons weten hoe u het liefst benaderd wordt.",
+        "reason": "Kies de reden om aan verkoop te denken.",
+        "timeline": "Kies uw verwachte tijdsbestek.",
+        "message": "Schrijf een kort bericht.",
+        "consent": "Bevestig dat we uw gegevens mogen verwerken om op uw aanvraag te reageren.",
+        "spam": "Uw inzending kon niet worden geverifieerd. Probeer het opnieuw.",
+        "rateLimited": "U heeft in korte tijd meerdere aanvragen verstuurd. Probeer het later opnieuw of neem per e-mail contact op.",
+        "duplicate": "We hebben al een aanvraag met deze gegevens ontvangen. We nemen contact met u op — u hoeft hem niet opnieuw te versturen.",
+        "notConfigured": "De aanvraagservice is nog niet volledig ingesteld. Neem per e-mail contact met ons op.",
+        "generic": "Uw aanvraag kon niet worden verstuurd. Probeer het zo nog een keer."
+      }
+    },
+    "fields": {
+      "country": "Land",
+      "countryPlaceholder": "Kies een land",
+      "postalCode": "Postcode",
+      "city": "Plaats",
+      "street": "Straat en huisnummer (optioneel)",
+      "streetPlaceholder": "Straat en huisnummer",
+      "propertyType": "Pandtype",
+      "propertyTypePlaceholder": "Kies een pandtype",
+      "units": "Aantal wooneenheden (geschat)",
+      "area": "Geschatte gebouwoppervlakte (m²)",
+      "occupancy": "Huidige bewoningsstatus",
+      "occupancyPlaceholder": "Kies de bewoningsstatus",
+      "constructionYear": "Bouwjaar (optioneel)",
+      "renovation": "Renovatiestatus (optioneel)",
+      "renovationPlaceholder": "Kies de renovatiestatus",
+      "propertyCount": "Aantal panden (optioneel)",
+      "propertyCountPlaceholder": "Kies het aantal panden",
+      "firstName": "Voornaam",
+      "lastName": "Achternaam",
+      "email": "E-mailadres",
+      "phone": "Telefoonnummer (optioneel)",
+      "contactMethod": "Gewenste contactwijze",
+      "reason": "Reden om aan verkoop te denken (optioneel)",
+      "reasonPlaceholder": "Kies een reden",
+      "timeline": "Verwacht tijdsbestek (optioneel)",
+      "timelinePlaceholder": "Kies een tijdsbestek",
+      "message": "Aanvullend bericht (optioneel)",
+      "messagePlaceholder": "Is er iets anders dat we moeten weten over het pand of uw situatie?",
+      "consent": "Ik ga ermee akkoord dat Huurbaken de bovenstaande gegevens verwerkt om op mijn aanvraag te reageren, zoals beschreven in de <link>privacyverklaring</link>.",
+      "consentLink": "privacyverklaring",
+      "honeypot": "Bedrijf"
+    },
+    "options": {
+      "countries": {
+        "de": "Duitsland",
+        "nl": "Nederland",
+        "be": "België",
+        "at": "Oostenrijk",
+        "other": "Anders"
+      },
+      "propertyTypes": {
+        "apartmentBuilding": "Appartementengebouw",
+        "multiFamilyHouse": "Meergezinswoning",
+        "rentedHouse": "Verhuurde losse woning",
+        "rentedApartment": "Verhuurd appartement",
+        "portfolio": "Woonportefeuille",
+        "mixedUse": "Gemengd gebouw"
+      },
+      "occupancy": {
+        "fullyRented": "Volledig verhuurd",
+        "partiallyRented": "Gedeeltelijk verhuurd",
+        "vacant": "Leegstaand"
+      },
+      "renovation": {
+        "renovated": "Gerennoveerd",
+        "partiallyRenovated": "Gedeeltelijk gerennoveerd",
+        "needsRenovation": "Renovatie nodig",
+        "original": "Originele staat",
+        "unsure": "Niet zeker"
+      },
+      "propertyCounts": {
+        "one": "1 pand",
+        "twoToFour": "2–4 panden",
+        "fiveToTen": "5–10 panden",
+        "moreThanTen": "Meer dan 10"
+      },
+      "contactMethods": {
+        "email": "E-mail",
+        "phone": "Telefoon"
+      },
+      "reasons": {
+        "inherited": "Geërfde woning",
+        "retirement": "Pensioen",
+        "simplifying": "Portefeuille vereenvoudigen",
+        "relocation": "Verhuizen",
+        "financial": "Financiële overwegingen",
+        "other": "Anders"
+      },
+      "timelines": {
+        "asap": "Zo snel mogelijk",
+        "sixMonths": "Binnen 6 maanden",
+        "oneYear": "Binnen een jaar",
+        "flexible": "Flexibel / alleen verkennen"
+      }
+    },
+    "review": {
+      "title": "Controleer Uw Aanvraag",
+      "intro": "Bekijk de onderstaande gegevens. U kunt elke sectie aanpassen vóór het versturen.",
+      "sections": {
+        "location": "Locatie van het pand",
+        "details": "Pandgegevens",
+        "owner": "Uw gegevens",
+        "additional": "Aanvullende informatie"
+      },
+      "unitsValue": "{count} wooneenheid(en)",
+      "areaValue": "{area} m²",
+      "constructionYearValue": "Bouwjaar {year}",
+      "notProvided": "Niet opgegeven",
+      "consentTitle": "Toestemming",
+      "successTitle": "Dank u wel voor uw contact met Huurbaken.",
+      "successBody": "We hebben uw vastgoedaanvraag ontvangen. Ons team bekijkt de gegevens en neemt contact met u op om de vervolgstappen te bespreken.",
+      "successAgain": "Nog een aanvraag indienen"
+    }
+  },
+  "privacyPage": {
+    "hero": {
+      "eyebrow": "Privacy",
+      "title": "Privacyverklaring.",
+      "updated": "Laatst bijgewerkt: december 2026",
+      "notice": "Dit document is een voorbeeld, opgesteld voor het fictieve merk Huurbaken. Alle bedrijfsgegevens tussen vierkante haken moeten worden ingevuld en de inhoud moet door een juridisch professional worden gecontroleerd vóór enig echt gebruik."
+    },
+    "sections": {
+      "controller": {
+        "title": "1. Verwerkingsverantwoordelijke",
+        "body": "De verwerkingsverantwoordelijke voor de verwerking van persoonsgegevens op deze website is:\n[Huurbaken — rechtspersoon]\n[Straat en nummer]\n[Postcode en plaats]\n[Land]\nE-mail: [contacte-mail]\nAlle gegevens tussen vierkante haken zijn plaatsaanduidingen en moeten vóór gebruik worden ingevuld."
+      },
+      "dataCollected": {
+        "title": "2. Gegevens die We Verzamelen",
+        "body": "Wanneer u via deze website een aanvraag indient, verwerken we de gegevens die u verstrekt: uw naam, uw e-mailadres, uw telefoonnummer (indien opgegeven) en de informatie die u over uw pand en situatie deelt. Bij het algemene contactformulier verwerken we uw naam, e-mailadres en bericht."
+      },
+      "purpose": {
+        "title": "3. Doel van de Verwerking",
+        "body": "We gebruiken uw gegevens uitsluitend om op uw aanvraag te reageren en een mogelijk gesprek over uw pand voor te bereiden. We gebruiken uw gegevens niet voor marketing, verkopen ze niet en delen ze niet met derden voor eigen doeleinden."
+      },
+      "contactForm": {
+        "title": "4. Verwerking van Aanvragen via Contactformulieren",
+        "body": "Aanvragen die via onze formulieren worden ingediend, worden via een versleutelde verbinding verzonden, gecontroleerd om misbruik te voorkomen en doorgestuurd naar het team dat reageert. Technische metadata (zoals het tijdstip van inzending en het IP-adres van de afzender) kunnen tijdelijk worden verwerkt om de formulieren te beschermen tegen spam en misbruik."
+      },
+      "retention": {
+        "title": "5. Bewaartermijnen",
+        "body": "We bewaren aanvraaggegevens alleen zo lang als nodig is om op uw aanvraag te reageren en een eventueel vervolggesprek af te handelen. Als er geen transactie volgt, worden de gegevens na [bewaartermijn — nader te bepalen, bijv. 6 of 12 maanden] verwijderd, tenzij u ons vraagt ze eerder te verwijderen."
+      },
+      "sharing": {
+        "title": "6. Delen van Gegevens",
+        "body": "Uw gegevens worden alleen gedeeld met de dienstverleners die strikt noodzakelijk zijn voor het exploiteren van deze website en het afleveren van aanvragen (bijvoorbeeld de e-mailbezorgdienst). Deze partijen verwerken gegevens namens ons en op onze instructie. Verdere deling vereist uw toestemming of een wettelijke grondslag."
+      },
+      "rights": {
+        "title": "7. Uw Rechten",
+        "body": "U heeft het recht om de persoonsgegevens die we over u bijhouden in te zien, te laten corrigeren of wissen, de verwerking te beperken, ertegen bezwaar te maken en uw gegevens in een overdraagbaar formaat te ontvangen. Om een van deze rechten uit te oefenen, contacteert u ons op [contacte-mail]. U heeft ook het recht een klacht in te dienen bij de bevoegde toezichthoudende autoriteit."
+      },
+      "contact": {
+        "title": "8. Contact",
+        "body": "Voor vragen over deze privacyverklaring of de manier waarop uw gegevens worden behandeld, neemt u contact op via [contacte-mail]."
+      },
+      "gdpr": {
+        "title": "9. Toepasselijke AVG-Overwegingen",
+        "body": "Deze website is bedoeld om binnen de Europese Unie te werken. De hier beschreven verwerking van persoonsgegevens is gebaseerd op de Algemene Verordening Gegevensbescherming (AVG): verwerking geschiedt op basis van toestemming (art. 6 lid 1 sub a AVG) wanneer u een aanvraag indient, en op basis van gerechtvaardigde belangen (art. 6 lid 1 sub f AVG) voor de technische bescherming van de formulieren. [Deze sectie moet door juridisch adviseur worden gecontroleerd in lijn met de werkelijke verwerkingsactiviteiten.]"
+      }
+    }
+  },
+  "imprintPage": {
+    "hero": {
+      "eyebrow": "Juridisch",
+      "title": "Juridische Informatie (Impressum).",
+      "notice": "Deze pagina volgt het Duitse Impressum-patroon. Elke waarde hieronder is een plaatsaanduiding tussen vierkante haken — niets hiervan mag worden gepubliceerd zonder invulling en juridische controle. Huurbaken is een fictief merk; er wordt geen echt bedrijf, adres, registratie of persoon vermeld."
+    },
+    "sections": {
+      "provider": {
+        "title": "Informatie conform Section 5 TMG",
+        "body": "[Huurbaken — rechtsvorm, bijv. GmbH]\n[Straat en huisnummer]\n[Postcode en plaats]\n[Land]\n\nVertegenwoordigd door: [naam directeur]"
+      },
+      "registration": {
+        "title": "Register en btw",
+        "body": "Registratierechtbank: [registerrechtbank, bijv. Amtsgericht …]\nRegistratienummer: [HRB-nummer]\nBtw-identificatienummer: [btw-nummer conform Section 27a UStG]"
+      },
+      "contact": {
+        "title": "Contact",
+        "body": "E-mail: [contacte-mail]\nTelefoon: [telefoonnummer, indien van toepassing]"
+      },
+      "responsible": {
+        "title": "Verantwoordelijk voor de inhoud conform Section 55 (2) RStV",
+        "body": "[Naam]\n[Adres]\n[Postcode en plaats]"
+      },
+      "disclaimer": {
+        "title": "Opmerking",
+        "body": "Deze juridische pagina is onderdeel van een demonstratiewebsite voor een fictief bedrijf. Ze mag niet als juridisch advies worden gebruikt. Vóór echte inzet moeten alle plaatsaanduidingen worden vervangen door gecontroleerde bedrijfsgegevens en moet de pagina door juridisch adviseur worden bekeken."
+      }
+    }
+  },
+  "forms": {
+    "errors": {
+      "name": "Vul uw naam in.",
+      "email": "Vul een geldig e-mailadres in.",
+      "message": "Schrijf een kort bericht.",
+      "postalCode": "Vul een postcode in.",
+      "city": "Vul de plaats in.",
+      "propertyType": "Kies het pandtype.",
+      "rateLimited": "Vanaf uw verbinding zijn in korte tijd meerdere berichten verstuurd. Probeer het later opnieuw of neem per e-mail contact op.",
+      "notConfigured": "De berichtenservice is nog niet volledig ingesteld. Neem per e-mail contact met ons op.",
+      "generic": "Uw bericht kon niet worden verstuurd. Probeer het zo nog een keer."
+    }
+  },
+  "notFoundPage": {
+    "title": "Deze Pagina Bestaat Niet.",
+    "body": "Mogelijk is de pagina die u zoekt verplaatst of verwijderd. Wellicht vindt u de antwoorden die u zoekt op onze pagina's voor eigenaren.",
+    "cta": "Terug naar de Homepage",
+    "secondary": "Veelgestelde vragen bekijken"
+  },
+  "jsonLd": {
+    "breadcrumbs": "Broodkruimels"
+  }
+}
