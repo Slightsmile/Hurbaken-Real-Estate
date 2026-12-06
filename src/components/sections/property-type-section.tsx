@@ -91,11 +91,12 @@ export function PropertyTypeSection() {
         </Reveal>
       </PageContainer>
 
-      <div
-        ref={railRef}
-        onScroll={onScroll}
-        className="no-scrollbar mt-12 flex snap-x snap-mandatory gap-6 overflow-x-auto scroll-smooth pb-2 pl-5 pr-5 sm:pl-8 lg:pl-12"
-      >
+      <PageContainer wide>
+        <div
+          ref={railRef}
+          onScroll={onScroll}
+          className="no-scrollbar -mr-5 mt-12 flex snap-x snap-mandatory gap-6 overflow-x-auto scroll-smooth pb-2 pr-5 sm:-mr-8 sm:pr-8 lg:-mr-12 lg:pr-12"
+        >
         {categories.map((category, index) => (
           <article
             key={category.key}
@@ -136,7 +137,8 @@ export function PropertyTypeSection() {
           </article>
         ))}
         <div aria-hidden="true" className="w-2 shrink-0 sm:w-6" />
-      </div>
+        </div>
+      </PageContainer>
 
       <PageContainer wide className="mt-8 flex items-center justify-between gap-6">
         <div

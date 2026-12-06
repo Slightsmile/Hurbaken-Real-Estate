@@ -53,7 +53,7 @@ export function Header() {
     <header className="pointer-events-none fixed inset-x-0 top-0 z-40 flex justify-center px-4 pt-3 sm:px-6 sm:pt-5">
       <div
         className={cn(
-          "pointer-events-auto flex w-full max-w-[1320px] items-center justify-between gap-4 rounded-full border transition-all duration-500 ease-out-expo",
+          "pointer-events-auto relative flex w-full max-w-[1320px] items-center justify-between gap-4 rounded-full border transition-all duration-500 ease-out-expo",
           solid
             ? "border-ink/10 bg-cream/92 px-3 py-2 shadow-[0_10px_40px_-12px_rgba(10,20,33,0.28)] backdrop-blur-xl sm:px-4"
             : "border-cream/15 bg-ink/10 px-3 py-2 backdrop-blur-md sm:px-4"
@@ -73,7 +73,7 @@ export function Header() {
 
         <nav
           aria-label={t("home")}
-          className="hidden items-center gap-1 lg:flex"
+          className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-0.5 lg:flex"
         >
           {navItems.map((item) => (
             <Link
@@ -81,7 +81,7 @@ export function Header() {
               href={item.href}
               aria-current={isActive(item.href) ? "page" : undefined}
               className={cn(
-                "rounded-full px-3.5 py-2 text-[0.84rem] font-medium tracking-[-0.005em] transition-colors duration-200",
+                "rounded-full px-3 py-2 text-[0.82rem] font-medium tracking-[-0.005em] transition-colors duration-200 xl:px-3.5 xl:text-[0.84rem]",
                 solid
                   ? isActive(item.href)
                     ? "bg-ink text-cream"

@@ -13,70 +13,39 @@ export default function OpengraphImage() {
           height: "100%",
           display: "flex",
           flexDirection: "column",
-          alignItems: "flex-start",
           justifyContent: "space-between",
-          backgroundColor: "#173b32",
+          backgroundColor: "#0f1a2b",
           padding: "72px",
         }}
       >
-        <div
-          style={{
-            display: "flex",
-            alignItems: "center",
-            gap: 20,
-          }}
-        >
-          <div
-            style={{
-              width: 56,
-              height: 56,
-              borderLeft: "12px solid #f4f0e7",
-              borderTop: "12px solid #f4f0e7",
-              borderRight: "12px solid #f4f0e7",
-              marginTop: 20,
-            }}
+        <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="https://huurbaken.local/logo-horizontal-light.png"
+            alt=""
+            width={440}
+            height={75}
+            style={{ width: 440, height: "auto" }}
           />
-          <div style={{ display: "flex", flexDirection: "column" }}>
-            <div style={{ display: "flex", gap: 8 }}>
-              <div style={{ width: 16, height: 16, background: "#c7a77a" }} />
-              <div style={{ width: 16, height: 16, background: "#c7a77a" }} />
-            </div>
-            <div style={{ display: "flex", gap: 8, marginTop: 8 }}>
-              <div style={{ width: 16, height: 16, background: "#c7a77a" }} />
-              <div style={{ width: 16, height: 16, background: "#c7a77a" }} />
-            </div>
-          </div>
         </div>
 
-        <div
-          style={{
-            display: "flex",
-            flexDirection: "column",
-            gap: 24,
-          }}
-        >
+        <div style={{ display: "flex", flexDirection: "column", gap: 26 }}>
           <div
             style={{
-              fontSize: 96,
-              color: "#f4f0e7",
-              letterSpacing: "-0.02em",
-              fontWeight: 700,
+              fontSize: 68,
+              color: "#f4f0e6",
+              letterSpacing: "-0.035em",
+              fontWeight: 600,
+              lineHeight: 1.02,
+              maxWidth: 900,
             }}
           >
-            Huurbaken
+            Direct buyers of rented residential property.
           </div>
-          <div
-            style={{
-              fontSize: 34,
-              color: "#f4f0e7",
-              opacity: 0.75,
-              maxWidth: 800,
-            }}
-          >
-            Direct purchase of rented residential property. Personal, discreet,
-            straightforward.
+          <div style={{ display: "flex", width: 120, height: 5, background: "#c7a77a" }} />
+          <div style={{ fontSize: 26, color: "#f4f0e6", opacity: 0.6 }}>
+            Personal · Discreet · Straightforward
           </div>
-          <div style={{ display: "flex", width: 120, height: 6, background: "#c7a77a" }} />
         </div>
       </div>
     ),
