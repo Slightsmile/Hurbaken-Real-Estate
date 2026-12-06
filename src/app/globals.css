@@ -187,6 +187,30 @@
     display: none;
   }
 
+  /*
+   * Horizontal rails: align the first card with PageContainer(wide) and let
+   * the track run all the way to the right viewport edge with no gap.
+   * 100% (not 100vw) so the classic scrollbar width is excluded.
+   */
+  .rail-gutter {
+    padding-left: 1.25rem;
+    scroll-padding-left: 1.25rem;
+  }
+
+  @media (min-width: 640px) {
+    .rail-gutter {
+      padding-left: 2rem;
+      scroll-padding-left: 2rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .rail-gutter {
+      padding-left: calc((100% - min(100%, 1560px)) / 2 + 3rem);
+      scroll-padding-left: calc((100% - min(100%, 1560px)) / 2 + 3rem);
+    }
+  }
+
   .display-hero {
     font-family: var(--font-display);
     font-weight: 600;

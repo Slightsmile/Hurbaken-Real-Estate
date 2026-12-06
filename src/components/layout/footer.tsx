@@ -2,7 +2,6 @@ import { getTranslations } from "next-intl/server";
 import { ArrowUpRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { Logo } from "@/components/brand/logo";
-import { LanguageSwitcher } from "@/components/layout/language-switcher";
 import { PageContainer } from "@/components/layout/page-container";
 import { socialLinks } from "@/lib/social";
 
@@ -12,6 +11,11 @@ const exploreLinks = [
   { href: "/about", key: "about" },
   { href: "/faq", key: "faq" },
   { href: "/contact", key: "contact" },
+] as const;
+
+const legalLinks = [
+  { href: "/privacy", key: "privacy" },
+  { href: "/imprint", key: "imprint" },
 ] as const;
 
 function SocialIcon({ name }: { name: string }) {
@@ -52,44 +56,26 @@ export async function Footer() {
 
   return (
     <footer className="relative isolate overflow-hidden bg-ink text-cream">
-      {/* Oversized brand statement */}
-      <div className="border-b border-cream/10 pt-16 sm:pt-20">
-        <PageContainer wide className="grid gap-12 pb-14 lg:grid-cols-[1.05fr_0.95fr] lg:items-end">
-          <div>
-            <Link
-              href="/"
-              className="inline-block rounded-full focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold"
-              aria-label="Huurbaken"
-            >
-              <Logo tone="inverted" size="md" wordmarkHidden />
-            </Link>
-            <p className="mt-7 max-w-sm text-[1rem] leading-relaxed text-cream/60">
-              {t("tagline")}
-            </p>
-          </div>
-          <div className="lg:text-right">
-            <p className="text-[1rem] leading-relaxed text-cream/50 lg:ml-auto lg:max-w-xs">
-              {t("rightNote")}
-            </p>
-            <div className="mt-8 flex items-center gap-2 lg:justify-end">
-              {socialLinks.map((social) => (
-                <a
-                  key={social.key}
-                  href={social.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={social.label}
-                  className="flex size-10 items-center justify-center rounded-full border border-cream/20 text-cream/70 transition-colors duration-200 hover:border-cream hover:bg-cream hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
-                >
-                  <SocialIcon name={social.key} />
-                </a>
-              ))}
-            </div>
-          </div>
-        </PageContainer>
-      </div>
+      <PageContainer
+        wide
+        className="relative z-10 grid gap-12 py-16 sm:py-20 md:grid-cols-2 lg:grid-cols-[1.4fr_0.7fr_0.7fr_1fr] lg:gap-12"
+      >
+        <div>
+          <Link
+            href="/"
+            className="inline-block rounded-full focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold"
+            aria-label="Huurbaken"
+          >
+            <Logo tone="inverted" size="md" wordmarkHidden />
+          </Link>
+          <p className="mt-7 max-w-sm text-[1rem] leading-relaxed text-cream/60">
+            {t("tagline")}
+          </p>
+          <p className="mt-4 max-w-sm text-[0.88rem] leading-relaxed text-cream/40">
+            {t("rightNote")}
+          </p>
+        </div>
 
-      <PageContainer wide className="relative z-10 grid gap-12 py-14 md:grid-cols-[1.3fr_1fr_1fr] md:gap-8">
         <nav aria-label={t("navigationTitle")}>
           <h2 className="eyebrow text-gold">{t("navigationTitle")}</h2>
           <ul className="mt-6 space-y-3">
@@ -113,37 +99,47 @@ export async function Footer() {
         <nav aria-label={t("legalTitle")}>
           <h2 className="eyebrow text-gold">{t("legalTitle")}</h2>
           <ul className="mt-6 space-y-3">
-            <li>
-              <Link
-                href="/privacy"
-                className="text-[0.95rem] text-cream/70 transition-colors hover:text-cream focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold"
-              >
-                {t("privacy")}
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="/imprint"
-                className="text-[0.95rem] text-cream/70 transition-colors hover:text-cream focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold"
-              >
-                {t("imprint")}
-              </Link>
-            </li>
+            {legalLinks.map((item) => (
+              <li key={item.href}>
+                <Link
+                  href={item.href}
+                  className="text-[0.95rem] text-cream/70 transition-colors hover:text-cream focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold"
+                >
+                  {t(item.key)}
+                </Link>
+              </li>
+            ))}
           </ul>
         </nav>
 
         <div>
-          <h2 className="eyebrow text-gold">{t("languageTitle")}</h2>
-          <div className="mt-6 w-fit">
-            <LanguageSwitcher tone="inverted" />
+          <h2 className="eyebrow text-gold">{t("contactTitle")}</h2>
+          <address className="mt-6 not-italic">
+            <p className="text-[0.95rem] leading-relaxed text-cream/70">
+              <span className="block">{t("addressLine1")}</span>
+              <span className="block">{t("addressLine2")}</span>
+            </p>
+            <a
+              href={`tel:${t("phoneHref")}`}
+              className="mt-4 inline-block text-[0.95rem] text-cream/70 transition-colors hover:text-cream focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold"
+            >
+              {t("phone")}
+            </a>
+          </address>
+          <div className="mt-7 flex items-center gap-2">
+            {socialLinks.map((social) => (
+              <a
+                key={social.key}
+                href={social.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={social.label}
+                className="flex size-10 items-center justify-center rounded-full border border-cream/20 text-cream/70 transition-colors duration-200 hover:border-cream hover:bg-cream hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+              >
+                <SocialIcon name={social.key} />
+              </a>
+            ))}
           </div>
-          <Link
-            href="/sell-your-property"
-            className="mt-8 inline-flex items-center gap-2 rounded-full bg-cream px-5 py-2.5 text-[0.88rem] font-medium text-ink transition-colors hover:bg-sand focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold"
-          >
-            {navT("cta")}
-            <ArrowUpRight aria-hidden="true" className="size-4" />
-          </Link>
         </div>
       </PageContainer>
 
@@ -158,9 +154,8 @@ export async function Footer() {
       </div>
 
       <div className="relative z-10 border-t border-cream/10">
-        <PageContainer wide className="flex flex-col gap-2 py-6 text-[0.8rem] text-cream/45 sm:flex-row sm:items-center sm:justify-between">
+        <PageContainer wide className="py-6 text-[0.8rem] text-cream/45">
           <p>{t("copyright", { year })}</p>
-          <p className="tracking-[0.04em]">{t("legalNote")}</p>
         </PageContainer>
       </div>
     </footer>

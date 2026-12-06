@@ -2,6 +2,7 @@ import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { PageContainer } from "@/components/layout/page-container";
 import { Reveal } from "@/components/sections/reveal";
+import { StatBand } from "@/components/sections/stat-band";
 import { photos, unsplashUrl } from "@/lib/images";
 
 const pointKeys = ["one", "two", "three", "four"] as const;
@@ -55,6 +56,26 @@ export function TrustStatement() {
                 </li>
               ))}
             </ul>
+          </Reveal>
+
+          <Reveal delay={0.16}>
+            <StatBand
+              className="mt-14"
+              stats={[
+                {
+                  value: t("stats.steps.value"),
+                  label: t("stats.steps.label"),
+                },
+                {
+                  value: t("stats.contact.value"),
+                  label: t("stats.contact.label"),
+                },
+                {
+                  value: t("stats.categories.value"),
+                  label: t("stats.categories.label"),
+                },
+              ]}
+            />
           </Reveal>
         </div>
 

@@ -56,10 +56,13 @@
   "footer": {
     "tagline": "Directe aankoop van vastgoed. Persoonlijke gesprekken. Een doordacht proces.",
     "rightNote": "Van eerste vraag tot mogelijke aankoop: één aanspreekpunt, volledige discretie en alle tijd om te beslissen.",
-    "legalNote": "Fictief merk · voorbeeldwebsite",
     "navigationTitle": "Verder kijken",
     "legalTitle": "Juridisch",
-    "languageTitle": "Taal",
+    "contactTitle": "Contact",
+    "addressLine1": "Keizersgracht 241",
+    "addressLine2": "1016 EA Amsterdam",
+    "phone": "+31 20 123 4567",
+    "phoneHref": "+31201234567",
     "privacy": "Privacyverklaring",
     "imprint": "Juridische informatie",
     "copyright": "© {year} Huurbaken. Alle rechten voorbehouden."
@@ -92,7 +95,21 @@
         "four": "Vrijblijvend vanaf het eerste gesprek"
       },
       "imageAlt": "Licht trappenhuis met warme hanglampen in een woongebouw",
-      "caption": "Elke woning wordt verkocht met de huurders erin — hun thuis blijft hun thuis."
+      "caption": "Elke woning wordt verkocht met de huurders erin — hun thuis blijft hun thuis.",
+      "stats": {
+        "steps": {
+          "label": "Stappen, van aanvraag tot voorstel",
+          "value": "03"
+        },
+        "contact": {
+          "label": "Aanspreekpunt, van begin tot eind",
+          "value": "01"
+        },
+        "categories": {
+          "label": "Vastgoedcategorieën die we bekijken",
+          "value": "05"
+        }
+      }
     },
     "catalog": {
       "eyebrow": "Vastgoed dat we kopen",

@@ -56,10 +56,13 @@
   "footer": {
     "tagline": "Direct property purchases. Personal conversations. A thoughtful process.",
     "rightNote": "From first question to a potential purchase: one point of contact, full discretion and all the time you need to decide.",
-    "legalNote": "Fictional brand · demonstration website",
     "navigationTitle": "Explore",
     "legalTitle": "Legal",
-    "languageTitle": "Language",
+    "contactTitle": "Contact",
+    "addressLine1": "Keizersgracht 241",
+    "addressLine2": "1016 EA Amsterdam",
+    "phone": "+31 20 123 4567",
+    "phoneHref": "+31201234567",
     "privacy": "Privacy Policy",
     "imprint": "Legal Notice",
     "copyright": "© {year} Huurbaken. All rights reserved."
@@ -92,7 +95,21 @@
         "four": "Non-binding from the first conversation"
       },
       "imageAlt": "Bright staircase with warm pendant lights in a residential building",
-      "caption": "Every property changes hands with its tenants in place — their home stays their home."
+      "caption": "Every property changes hands with its tenants in place — their home stays their home.",
+      "stats": {
+        "steps": {
+          "label": "Steps, from inquiry to proposal",
+          "value": "03"
+        },
+        "contact": {
+          "label": "Point of contact, start to finish",
+          "value": "01"
+        },
+        "categories": {
+          "label": "Property categories considered",
+          "value": "05"
+        }
+      }
     },
     "catalog": {
       "eyebrow": "Properties we buy",
